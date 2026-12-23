@@ -76,14 +76,6 @@
             android:paddingBottom="8dp" />
 
         <com.kdt.mcgui.LauncherMenuButton
-            android:id="@+id/news_button"
-            style="@style/LauncherMenuButton.Universal"
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:text="Discover"
-            android:drawableStart="@drawable/ic_px_book" />
-
-        <com.kdt.mcgui.LauncherMenuButton
             android:id="@+id/custom_control_button"
             style="@style/LauncherMenuButton.Universal"
             android:layout_width="match_parent"
@@ -252,6 +244,7 @@
             android:layout_marginBottom="@dimen/_15sdp"
             android:textAllCaps="true"
             android:text="@string/main_play"
+            android:background="@drawable/rw_play_button_background"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintBottom_toBottomOf="parent" />
