@@ -7,6 +7,9 @@
         <item name="android:windowContentOverlay">@null</item>
         <item name="android:statusBarColor">@color/background_status_bar</item>
         <item name="android:navigationBarColor">@color/background_app</item>
+        <item name="colorButtonNormal">@color/rw_button_purple</item>
+        <item name="android:colorAccent">@color/rw_accent_purple</item>
+        <item name="colorAccent">@color/rw_accent_purple</item>
         <item name="preferenceTheme">@style/PreferenceThemeOverlay.v14.Material</item>
         <item name="android:textSize">@dimen/_12ssp</item>
         <item name="dialogCornerRadius">0dp</item>
