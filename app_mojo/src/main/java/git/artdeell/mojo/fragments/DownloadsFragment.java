@@ -208,14 +208,48 @@ public class DownloadsFragment extends Fragment {
             showMessage("No results found. Try another search or Minecraft version.");
             return;
         }
+        TextView count = text(projects.size() + " RESULTS", 11,
+                Color.rgb(190, 175, 205), true);
+        count.setPadding(dp(4), dp(8), dp(4), dp(8));
+        resultsContainer.addView(count);
+
         for (Project project : projects) {
-            TextView item = text(project.title + "\n" + project.description + "\n" +
-                    project.platform + "  •  Tap to choose a file", 14, Color.WHITE, true);
-            item.setPadding(dp(12), dp(10), dp(12), dp(10));
-            item.setBackgroundColor(Color.rgb(37, 27, 48));
-            LinearLayout.LayoutParams lp = params(-1, -2, 0, 0, 0, dp(8));
-            resultsContainer.addView(item, lp);
-            item.setOnClickListener(v -> loadProjectFiles(project));
+            LinearLayout card = new LinearLayout(requireContext());
+            card.setOrientation(LinearLayout.VERTICAL);
+            card.setPadding(dp(14), dp(12), dp(14), dp(12));
+            android.graphics.drawable.GradientDrawable cardBackground =
+                    new android.graphics.drawable.GradientDrawable();
+            cardBackground.setColor(Color.rgb(34, 26, 45));
+            cardBackground.setCornerRadius(dp(12));
+            cardBackground.setStroke(dp(1), Color.rgb(67, 48, 87));
+            card.setBackground(cardBackground);
+
+            TextView name = text(project.title, 16, Color.WHITE, true);
+            card.addView(name);
+
+            TextView description = text(project.description == null || project.description.trim().isEmpty()
+                    ? "No description provided." : project.description, 12,
+                    Color.rgb(190, 180, 202), false);
+            description.setMaxLines(2);
+            description.setPadding(0, dp(5), 0, dp(8));
+            card.addView(description);
+
+            LinearLayout footer = new LinearLayout(requireContext());
+            footer.setGravity(Gravity.CENTER_VERTICAL);
+            TextView source = text(project.platform.toUpperCase(), 10,
+                    Color.rgb(190, 160, 230), true);
+            footer.addView(source, new LinearLayout.LayoutParams(0, dp(38), 1));
+
+            Button filesButton = button("VIEW FILES");
+            filesButton.setTextSize(11);
+            footer.addView(filesButton, new LinearLayout.LayoutParams(dp(118), dp(38)));
+            card.addView(footer);
+
+            LinearLayout.LayoutParams cardParams = params(-1, -2, 0, 0, 0, dp(10));
+            resultsContainer.addView(card, cardParams);
+            View.OnClickListener openFiles = v -> loadProjectFiles(project);
+            card.setOnClickListener(openFiles);
+            filesButton.setOnClickListener(openFiles);
         }
     }
 
