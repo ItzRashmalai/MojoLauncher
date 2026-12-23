@@ -57,6 +57,7 @@ public class MainMenuFragment extends Fragment {
         Button mOpenDirectoryButton = view.findViewById(R.id.open_files_button);
         Button mSettingsButton = view.findViewById(R.id.rw_settings_button);
         Button mModsButton = view.findViewById(R.id.rw_mods_button);
+        Button mDownloadsButton = view.findViewById(R.id.rw_downloads_button);
 
         ImageButton mEditProfileButton = view.findViewById(R.id.edit_profile_button);
         Button mPlayButton = view.findViewById(R.id.play_button);
@@ -73,6 +74,7 @@ public class MainMenuFragment extends Fragment {
         mOpenDirectoryButton.setOnClickListener((v)-> openGameDirectory(v.getContext()));
         mSettingsButton.setOnClickListener(v -> Tools.swapFragment(requireActivity(), LauncherPreferenceFragment.class, LauncherActivity.SETTING_FRAGMENT_TAG, null));
         mModsButton.setOnClickListener(v -> Tools.swapFragment(requireActivity(), SearchModFragment.class, SearchModFragment.TAG, null));
+        mDownloadsButton.setOnClickListener(v -> Tools.swapFragment(requireActivity(), DownloadsFragment.class, DownloadsFragment.TAG, null));
     }
 
     private void openGameDirectory(Context context) {
