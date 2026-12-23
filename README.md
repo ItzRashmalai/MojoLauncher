@@ -1,4 +1,6 @@
-<H1 align="center">MojoLauncher (a.k.a. MJLauncher)</H1>
+<H1 align="center">RW Launcher</H1>
+
+> RW Launcher is being developed from the MojoLauncher source to provide a customized Minecraft: Java Edition launcher experience on Android. It retains the upstream MojoLauncher/PojavLauncher code and third-party components; see the license and credits below. This project is not affiliated with Mojang or Microsoft.
 
 <a href="./README_RU.md">Readme на русском</a>
 
