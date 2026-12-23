@@ -5,6 +5,8 @@
 
     <color name="minebutton_color">#A78BFA</color>
     <color name="minebutton_secondary">#241B33</color>
+    <color name="rw_button_purple">#32145C</color>
+    <color name="rw_accent_purple">#A78BFA</color>
     <color name="background_app">#100D16</color>
     <color name="divider">@color/background_overlay</color>
     <color name="background_overlay">#352746</color>
