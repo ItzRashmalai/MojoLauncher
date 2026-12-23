@@ -64,6 +64,7 @@
             android:name=".LauncherActivity"
             android:label="RW Launcher"
             android:screenOrientation="sensorLandscape"
+            android:windowLayoutInDisplayCutoutMode="shortEdges"
             android:windowSoftInputMode="adjustResize"/>
         <activity
             android:name=".ImportControlActivity"
@@ -117,7 +118,8 @@
             android:configChanges="keyboardHidden|orientation|screenSize|smallestScreenSize|screenLayout|keyboard|navigation|uiMode"
             android:launchMode="singleTop"
             android:process=":game"
-            android:screenOrientation="sensorLandscape" />
+            android:screenOrientation="sensorLandscape"
+            android:windowLayoutInDisplayCutoutMode="shortEdges" />
 
         <provider
             android:name=".utils.scoped.FolderProvider"
