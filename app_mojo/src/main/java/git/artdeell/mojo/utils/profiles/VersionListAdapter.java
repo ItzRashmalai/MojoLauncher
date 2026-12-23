@@ -63,6 +63,10 @@ public class VersionListAdapter extends BaseExpandableListAdapter implements Exp
         }
     }
 
+    public String getGroupName(int groupPosition) {
+        return mGroups[groupPosition];
+    }
+
     @Override
     public int getGroupCount() {
         return mGroups.length;
