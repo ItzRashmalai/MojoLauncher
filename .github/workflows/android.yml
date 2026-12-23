@@ -104,6 +104,22 @@ jobs:
           name: app-debug-noruntime
           path: out/app-debug-noruntime.apk
 
+      - name: Publish direct RW Launcher APK downloads
+        if: github.ref_name == 'rw-launcher'
+        uses: softprops/action-gh-release@v3
+        with:
+          name: RW Launcher APK
+          tag_name: rw-launcher-latest
+          prerelease: true
+          make_latest: false
+          body: |
+            RW Launcher development APKs.
+            Built from branch: rw-launcher
+            Commit: ${{ github.sha }}
+          files: |
+            out/app-debug-full.apk
+            out/app-debug-noruntime.apk
+
       - name: Release Nightly APK
         if: github.repository_owner == 'MojoLauncher' && github.ref_name == 'v3_openjdk'
         uses: softprops/action-gh-release@v3
