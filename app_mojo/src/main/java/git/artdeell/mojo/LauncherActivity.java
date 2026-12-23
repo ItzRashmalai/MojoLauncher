@@ -62,7 +62,9 @@ public class LauncherActivity extends BaseActivity {
     private final FragmentManager.FragmentLifecycleCallbacks mFragmentCallbackListener = new FragmentManager.FragmentLifecycleCallbacks() {
         @Override
         public void onFragmentResumed(@NonNull FragmentManager fm, @NonNull Fragment f) {
-            mSettingsButton.setImageDrawable(ContextCompat.getDrawable(getBaseContext(), f instanceof MainMenuFragment
+            boolean isMainMenu = f instanceof MainMenuFragment;
+            mSettingsButton.setVisibility(isMainMenu ? View.GONE : View.VISIBLE);
+            mSettingsButton.setImageDrawable(ContextCompat.getDrawable(getBaseContext(), isMainMenu
                     ? R.drawable.ic_px_sliders : R.drawable.ic_px_home));
         }
     };
