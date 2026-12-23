@@ -2,6 +2,8 @@
 
 > RW Launcher is being developed from the MojoLauncher source to provide a customized Minecraft: Java Edition launcher experience on Android. It retains the upstream MojoLauncher/PojavLauncher code and third-party components; see the license and credits below. This project is not affiliated with Mojang or Microsoft.
 
+**RW Launcher branch status:** the `rw-launcher` branch contains the first branding and landscape UI changes, removes the social button, and currently offers offline and Ely.by sign-in choices. Microsoft sign-in is intentionally deferred. APK build and device testing have not yet been verified.
+
 <a href="./README_RU.md">Readme на русском</a>
 
 <img src="./app_mojo/src/main/assets/mojo.png" align="left" width="150" height="150" alt="MojoLauncher logo">
