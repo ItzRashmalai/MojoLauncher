@@ -158,8 +158,8 @@ public class DownloadsFragment extends Fragment {
     private ArrayList<Project> searchModrinth(String category, String query, String version) throws Exception {
         String type = "Mods".equals(category) ? "mod" :
                 ("Resource Packs".equals(category) ? "resourcepack" : "shader");
-        String facets = "[[\\"project_type:" + type + "\\"]" +
-                (version.isEmpty() ? "" : ",[\\"versions:" + version + "\\"]") + "]";
+        String facets = "[[\"project_type:" + type + "\"]" +
+                (version.isEmpty() ? "" : ",[\"versions:" + version + "\"]") + "]";
         String url = "https://api.modrinth.com/v2/search?query=" + enc(query) +
                 "&facets=" + enc(facets) + "&limit=30&index=relevance";
         JsonObject response = ApiHandler.getFullUrl(url, JsonObject.class);
