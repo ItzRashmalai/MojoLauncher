@@ -2,7 +2,6 @@
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/fragment_menu_main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -10,13 +9,13 @@
 
     <LinearLayout
         android:id="@+id/rw_sidebar"
-        android:layout_width="164dp"
+        android:layout_width="174dp"
         android:layout_height="match_parent"
         android:orientation="vertical"
-        android:paddingStart="10dp"
-        android:paddingEnd="10dp"
-        android:paddingTop="14dp"
-        android:paddingBottom="10dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="12dp"
         android:background="@color/background_bottom_bar"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
@@ -27,32 +26,42 @@
             android:layout_height="wrap_content"
             android:gravity="center_vertical"
             android:orientation="vertical"
-            android:paddingStart="7dp"
-            android:paddingTop="4dp"
-            android:paddingBottom="22dp">
+            android:paddingStart="8dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="26dp">
             <ImageView
-                android:layout_width="54dp"
-                android:layout_height="54dp"
+                android:layout_width="58dp"
+                android:layout_height="58dp"
                 android:src="@drawable/rw_logo"
                 android:contentDescription="@string/app_short_name" />
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="9dp"
-                android:text="RW LAUNCHER"
+                android:layout_marginTop="10dp"
+                android:text="RW Launcher"
                 android:textStyle="bold"
-                android:letterSpacing="0.08"
-                android:textSize="14sp"
+                android:textSize="17sp"
                 android:textColor="#FFFFFF" />
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="JAVA EDITION"
+                android:text="MINECRAFT JAVA"
                 android:textStyle="bold"
                 android:textSize="9sp"
-                android:letterSpacing="0.18"
+                android:letterSpacing="0.16"
                 android:textColor="#B88BDB" />
         </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:background="@drawable/rw_nav_selected"
+            android:text="⌂   Home"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
 
         <TextView
             android:layout_width="match_parent"
@@ -62,22 +71,23 @@
             android:textStyle="bold"
             android:letterSpacing="0.12"
             android:textColor="#9D86B5"
-            android:paddingStart="8dp"
-            android:paddingBottom="7dp" />
+            android:paddingStart="10dp"
+            android:paddingTop="22dp"
+            android:paddingBottom="8dp" />
 
         <com.kdt.mcgui.LauncherMenuButton
             android:id="@+id/news_button"
             style="@style/LauncherMenuButton.Universal"
             android:layout_width="match_parent"
-            android:layout_height="54dp"
-            android:text="@string/mcl_tab_wiki"
+            android:layout_height="48dp"
+            android:text="Discover"
             android:drawableStart="@drawable/ic_px_book" />
 
         <com.kdt.mcgui.LauncherMenuButton
             android:id="@+id/custom_control_button"
             style="@style/LauncherMenuButton.Universal"
             android:layout_width="match_parent"
-            android:layout_height="54dp"
+            android:layout_height="48dp"
             android:drawableStart="@drawable/ic_px_gamepad"
             android:text="@string/mcl_option_customcontrol" />
 
@@ -85,24 +95,24 @@
             android:id="@+id/install_jar_button"
             style="@style/LauncherMenuButton.Universal"
             android:layout_width="match_parent"
-            android:layout_height="54dp"
+            android:layout_height="48dp"
             android:drawableStart="@drawable/ic_px_java_run"
             android:text="@string/main_install_jar_file" />
 
         <View
             android:layout_width="match_parent"
             android:layout_height="1dp"
-            android:layout_marginStart="7dp"
-            android:layout_marginEnd="7dp"
-            android:layout_marginTop="9dp"
-            android:layout_marginBottom="9dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
             android:background="#3A2B49" />
 
         <com.kdt.mcgui.LauncherMenuButton
             android:id="@+id/share_logs_button"
             style="@style/LauncherMenuButton.Universal"
             android:layout_width="match_parent"
-            android:layout_height="54dp"
+            android:layout_height="48dp"
             android:drawableStart="@drawable/ic_px_sharelog"
             android:text="@string/main_share_logs" />
 
@@ -110,19 +120,19 @@
             android:id="@+id/open_files_button"
             style="@style/LauncherMenuButton.Universal"
             android:layout_width="match_parent"
-            android:layout_height="54dp"
+            android:layout_height="48dp"
             android:drawableStart="@drawable/ic_px_folder"
-            android:text="@string/mcl_button_open_directory" />
+            android:text="Game Files" />
     </LinearLayout>
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/rw_main_panel"
         android:layout_width="0dp"
         android:layout_height="match_parent"
-        android:paddingStart="26dp"
-        android:paddingEnd="26dp"
-        android:paddingTop="20dp"
-        android:paddingBottom="18dp"
+        android:paddingStart="30dp"
+        android:paddingEnd="30dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="20dp"
         app:layout_constraintStart_toEndOf="@id/rw_sidebar"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent"
@@ -132,33 +142,44 @@
             android:id="@+id/rw_welcome_title"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="MAKE SOMETHING GREAT."
+            android:text="Welcome to"
             android:textSize="23sp"
             android:textStyle="bold"
-            android:letterSpacing="0.02"
             android:textColor="#FFFFFF"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
         <TextView
+            android:id="@+id/rw_brand_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RW Launcher!"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#C06BFF"
+            android:layout_marginTop="1dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rw_welcome_title" />
+
+        <TextView
             android:id="@+id/rw_tagline"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Your Minecraft worlds, your way."
-            android:textSize="13sp"
-            android:textColor="#B99CCF"
+            android:text="Play Minecraft your way."
+            android:textSize="14sp"
+            android:textColor="#C7B8D5"
             android:layout_marginTop="5dp"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/rw_welcome_title" />
+            app:layout_constraintTop_toBottomOf="@id/rw_brand_title" />
 
         <LinearLayout
             android:id="@+id/rw_version_card"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:padding="16dp"
+            android:padding="17dp"
             android:background="@drawable/rw_panel_background"
-            android:layout_marginTop="22dp"
+            android:layout_marginTop="24dp"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toBottomOf="@id/rw_tagline">
@@ -167,10 +188,10 @@
                 android:id="@+id/rw_version_label"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="CHOOSE YOUR VERSION"
+                android:text="SELECT VERSION"
                 android:textSize="10sp"
                 android:textStyle="bold"
-                android:letterSpacing="0.12"
+                android:letterSpacing="0.13"
                 android:textColor="#C6A5E5" />
 
             <LinearLayout
@@ -178,7 +199,7 @@
                 android:layout_height="wrap_content"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
-                android:layout_marginTop="8dp">
+                android:layout_marginTop="9dp">
 
                 <com.kdt.mcgui.mcVersionSpinner
                     android:id="@+id/mc_version_spinner"
@@ -210,8 +231,8 @@
             android:textSize="10sp"
             android:textStyle="bold"
             android:letterSpacing="0.16"
-            android:textColor="#8F79A5"
-            android:layout_marginBottom="10dp"
+            android:textColor="#9D86B5"
+            android:layout_marginBottom="11dp"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintBottom_toTopOf="@id/play_button" />
 
