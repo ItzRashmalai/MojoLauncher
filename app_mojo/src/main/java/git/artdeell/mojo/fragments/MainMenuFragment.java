@@ -20,8 +20,6 @@ import com.kdt.mcgui.ProgressLayout;
 import com.kdt.mcgui.mcVersionSpinner;
 
 import git.artdeell.mojo.CustomControlsActivity;
-import git.artdeell.mojo.LauncherActivity;
-import git.artdeell.mojo.prefs.screens.LauncherPreferenceFragment;
 import git.artdeell.mojo.fragments.SearchModFragment;
 import git.artdeell.mojo.R;
 
@@ -72,7 +70,7 @@ public class MainMenuFragment extends Fragment {
         mShareLogsButton.setOnClickListener((v) -> shareLog(requireContext()));
 
         mOpenDirectoryButton.setOnClickListener((v)-> openGameDirectory(v.getContext()));
-        mSettingsButton.setOnClickListener(v -> Tools.swapFragment(requireActivity(), LauncherPreferenceFragment.class, LauncherActivity.SETTING_FRAGMENT_TAG, null));
+        mSettingsButton.setOnClickListener(v -> Tools.swapFragment(requireActivity(), RWSettingsFragment.class, RWSettingsFragment.TAG, null));
         mModsButton.setOnClickListener(v -> Tools.swapFragment(requireActivity(), SearchModFragment.class, SearchModFragment.TAG, null));
         mDownloadsButton.setOnClickListener(v -> Tools.swapFragment(requireActivity(), DownloadsFragment.class, DownloadsFragment.TAG, null));
     }
